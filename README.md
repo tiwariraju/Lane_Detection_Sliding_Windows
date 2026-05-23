@@ -70,7 +70,7 @@ pip install -r requirements.txt
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Aditya-Singh-SSJ2/Lane_Detection_Sliding_Windows.git
+git clone https://github.com/tiwariraju/Lane_Detection_Sliding_Windows.git
 cd Lane_Detection_Sliding_Windows
 ```
 
